@@ -5,7 +5,7 @@ import os
 app = Flask(__name__)
 
 # --- AYARLAR ---
-GEMINI_KEY = "BURA_OZ_KEY_INI_YAPISDIR" 
+GEMINI_KEY = "AIzaSyARuOX5HFBTECUbLMrS71Q8QlZXHY6TUUc" 
 SAHIB_NOMRE = "994517892421" 
 
 genai.configure(api_key=GEMINI_KEY)
